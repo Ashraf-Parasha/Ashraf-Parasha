@@ -25,13 +25,14 @@ Chaque projet existe en deux versions, française et anglaise : rapport PDF, cod
 | **Comment Shazam reconnaît une musique** : empreintes spectrales, 100 % de reconnaissance avec 3 secondes.<br>*Audio fingerprinting, a miniature Shazam.* | [shazam-reconnaissance](https://github.com/Ashraf-Parasha/shazam-reconnaissance) | [audio-fingerprinting](https://github.com/Ashraf-Parasha/audio-fingerprinting) |
 | **Jusqu'à combien de jours prévoir la météo** : exposant de Lyapunov du système de Lorenz, horizon de deux semaines.<br>*Weather predictability and the Lorenz system.* | [lorenz-weather-predictability](https://github.com/Ashraf-Parasha/lorenz-weather-predictability) | [weather-predictability-lorenz](https://github.com/Ashraf-Parasha/weather-predictability-lorenz) |
 
-### Data science sur données ouvertes · *Data science on open data*
+### Data Science et Intelligence Artificielle · *Data Science and Artificial Intelligence*
 
 | Projet · *Project* | 🇫🇷 Français | 🇬🇧 English |
 |---|---|---|
 | **Flux de transport et pollution à Nice** : NO₂ −10 % par an à météo égale, livraisons déplacées : −37 % d'exposition.<br>*Traffic, logistics and air pollution in Nice.* | [flux-pollution-nice](https://github.com/Ashraf-Parasha/flux-pollution-nice) | [nice-traffic-pollution](https://github.com/Ashraf-Parasha/nice-traffic-pollution) |
 | **Où le carburant est-il le moins cher** : carte interactive de 9 261 stations-service.<br>*Interactive map of fuel prices in France.* | [prix-carburants](https://github.com/Ashraf-Parasha/prix-carburants) · [carte](https://ashraf-parasha.github.io/prix-carburants/carte_prix_carburants.html) | [fuel-prices-france](https://github.com/Ashraf-Parasha/fuel-prices-france) · [map](https://ashraf-parasha.github.io/fuel-prices-france/fuel_prices_map.html) |
 | **Cartographie des crimes et délits** : ce qui va de pair avec la délinquance, type d'infraction par type d'infraction.<br>*Mapping crime in France.* | [crimes-delits](https://github.com/Ashraf-Parasha/crimes-delits) · [carte](https://ashraf-parasha.github.io/crimes-delits/carte_crimes_delits.html) | [crime-mapping-france](https://github.com/Ashraf-Parasha/crime-mapping-france) · [map](https://ashraf-parasha.github.io/crime-mapping-france/crime_map.html) |
+| **Fiabilité des assistants d’intelligence artificielle** · 144 dossiers sur 300 orientés automatiquement, dont 5 mal dirigés.<br>*Reliability of Artificial Intelligence Assistants* | [Rapport PDF](https://github.com/Ashraf-Parasha/fiabilite-assistants-ia/blob/main/fr/rapport.pdf) · [Code](https://github.com/Ashraf-Parasha/fiabilite-assistants-ia/blob/main/fr/analyse.ipynb) | [PDF report](https://github.com/Ashraf-Parasha/fiabilite-assistants-ia/blob/main/en/rapport.pdf) · [Code](https://github.com/Ashraf-Parasha/fiabilite-assistants-ia/blob/main/en/analyse.ipynb) |
 
 ---
 
